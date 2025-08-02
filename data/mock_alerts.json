@@ -1,0 +1,29 @@
+[
+  {
+    "TimeGenerated": "2024-04-01T14:23:00Z",
+    "AlertName": "Suspicious PowerShell Execution",
+    "DeviceName": "WIN-ABC123",
+    "Severity": "High",
+    "Tactics": ["Execution"],
+    "TechniqueId": "T1059.001",
+    "Actor": "Unknown IP (198.51.100.44)"
+  },
+  {
+    "TimeGenerated": "2024-04-01T10:15:00Z",
+    "AlertName": "Brute Force Attack Detected",
+    "DeviceName": "SRV-MAIL",
+    "Severity": "High",
+    "Tactics": ["Credential Access"],
+    "TechniqueId": "T1110",
+    "Actor": "192.168.1.100"
+  },
+  {
+    "TimeGenerated": "2024-03-31T22:40:00Z",
+    "AlertName": "Malware Detected: Emotet",
+    "DeviceName": "USER-LAPTOP",
+    "Severity": "High",
+    "Tactics": ["Malware"],
+    "TechniqueId": "T1203",
+    "Actor": "Download from phishing email"
+  }
+]

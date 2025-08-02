@@ -1,0 +1,10 @@
+// AI-generated KQL: Last 3 high-severity alerts with MITRE mapping
+SecurityAlert
+| where Severity == "High"
+| sort by TimeGenerated desc
+| take 3
+| project TimeGenerated, AlertName, DeviceName, Severity, Tactics, TechniqueId, Actor
+| join ( 
+    AlertEvidence 
+    | project DeviceName, EvidenceRole, Description 
+) on DeviceName
